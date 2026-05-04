@@ -1,0 +1,8 @@
+{
+  "name": "Recife Trainer Pro SUN 2",
+  "description": "Personalized AI fitness trainer for Recife's climate and diverse workout locations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
